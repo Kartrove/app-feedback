@@ -1,0 +1,20 @@
+name: Funktion vorschlagen
+description: Schlage eine neue Funktion oder eine Verbesserung für die Kartrove-App vor.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Diese Meldung ist öffentlich. Bitte entferne persönliche Daten aus Text und Anhängen.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Was möchtest du in der App tun?
+      description: Beschreibe deinen Vorschlag und wann er dir helfen würde.
+    validations:
+      required: true
+  - type: textarea
+    id: current-experience
+    attributes:
+      label: Wie löst du das heute?
+      description: Beschreibe bei Bedarf, was dir im aktuellen Ablauf fehlt.

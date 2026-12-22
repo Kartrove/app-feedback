@@ -1,0 +1,40 @@
+name: Fehler melden
+description: Melde ein Problem in der Kartrove-App für Android oder iOS.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Diese Meldung ist öffentlich. Bitte entferne persönliche Daten aus Text und Anhängen.
+        Bei Kontoproblemen nutze in der App **Profil → Einstellungen → Problem melden**.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plattform
+      options:
+        - Android
+        - iOS
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Was ist passiert?
+      description: Beschreibe, was passiert ist und was du erwartet hast.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Schritte zum Nachvollziehen
+      description: Welche Schritte führen zu dem Problem? Tritt es jedes Mal auf?
+  - type: input
+    id: app_version
+    attributes:
+      label: App-Version und Build
+      placeholder: Zum Beispiel 0.24.1 / Build 220
+  - type: input
+    id: device
+    attributes:
+      label: Gerät und Betriebssystemversion
+      placeholder: Zum Beispiel Pixel 8 mit Android 16
