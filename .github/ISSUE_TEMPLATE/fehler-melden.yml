@@ -1,6 +1,6 @@
 name: Fehler melden
 description: Melde ein Problem in der Kartrove-App für Android oder iOS.
-labels: ["bug"]
+labels: ["Fehler"]
 body:
   - type: markdown
     attributes:
